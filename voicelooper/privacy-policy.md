@@ -60,7 +60,7 @@ This policy may be updated when needed. Changes take effect when they are posted
 
 If you have questions about this policy, please contact:
 
-kaoru.kajihara.mail@gmail.com
+[kaoru.kajihara.mail@gmail.com](<mailto:kaoru.kajihara.mail@gmail.com>)
 
 ---
 
@@ -118,4 +118,5 @@ Tsumugi Lab（以下「開発者」）は、Android アプリ「VoiceLooper」�
 
 本ポリシーに関するお問い合わせは、次の連絡先までお願いします。
 
-kaoru.kajihara.mail@gmail.com
+[kaoru.kajihara.mail@gmail.com](<mailto:kaoru.kajihara.mail@gmail.com>)
+
