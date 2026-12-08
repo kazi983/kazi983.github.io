@@ -1,4 +1,4 @@
-# VoiceLooper Privacy Policy / プライバシーポリシー
+# Parrot Loop Privacy Policy / プライバシーポリシー
 
 Effective date / 制定日: 2026-12-07
 
@@ -8,7 +8,7 @@ Effective date / 制定日: 2026-12-07
 
 ## English
 
-This privacy policy explains how Tsumugi Lab ("the developer") handles information in the Android app "VoiceLooper" ("the app").
+This privacy policy explains how Tsumugi Lab ("the developer") handles information in the Android app "Parrot Loop" ("the app").
 
 ### 1. Microphone and recordings
 
@@ -66,7 +66,7 @@ If you have questions about this policy, please contact:
 
 ## 日本語
 
-Tsumugi Lab（以下「開発者」）は、Android アプリ「VoiceLooper」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。
+Tsumugi Lab（以下「開発者」）は、Android アプリ「Parrot Loop」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。
 
 ### 1. マイクと録音データ
 
